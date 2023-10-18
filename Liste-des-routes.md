@@ -21,8 +21,7 @@
 | Description      	| Valide la connexion de l'utilisateur  	|
 | Type du résultat 	| Redirection                           	|
 | Contrôleur       	| LoginController                       	|
-| Paramètres       	| username : string
- passsword: string 	|
+| Paramètres       	| username : string \n passsword: string 	|
 | Réussite              | Redirection vers /          |
 | Echec                 | Redirection vers /login
 
