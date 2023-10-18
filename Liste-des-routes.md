@@ -75,6 +75,19 @@ IMPLEMENTE: OUI
 
 # Routes AJAX
 ## Obtention des musiques dont le nom commence par une string donnée
+IMPLEMENTE: OUI
+| GET              	| /get_song_beginning_with/{search_string}            	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Obtient les musiques commençant par le string donné 	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| RequestController                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| Directement dans l'URL: search_string               	|
+| Réussite         	| #TODO                                               	|
+| Echec            	| #TODO                                               	|
+
+## Obtention du tableau de comparaison de musique
+IMPLEMENTE: OUI
 | GET              	| /get_song_beginning_with/{search_string}            	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
