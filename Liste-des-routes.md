@@ -21,7 +21,7 @@
 | Description      	| Valide la connexion de l'utilisateur  	|
 | Type du résultat 	| Redirection                           	|
 | Contrôleur       	| LoginController                       	|
-| Paramètres       	| username : string p a s sword: string 	|
+| Paramètres       	| username : string passsword: string 	|
 | Réussite              | Redirection vers /          |
 | Echec                 | Redirection vers /login
 
@@ -38,7 +38,7 @@
 | Description      	| Affiche le formulaire d'inscription              	|
 | Type du résultat 	| Redirection                                      	|
 | Contrôleur       	| UserController                                   	|
-| Paramètres       	| username: string p a s s w o r d :   s t r i n g 	|
+| Paramètres       	| username: string password : string 	|
 | Réussite         	| Redirection vers /                     	        |
 | Echec            	| Redirection vers /users/create                        |
 
