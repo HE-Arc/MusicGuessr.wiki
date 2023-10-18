@@ -3,7 +3,7 @@
 
 | GET              	| /          	|
 |------------------	|------------	|
-| Description      	| Affiche la page principale (La page de jeu   	|
+| Description      	| Affiche la page principale (La page de jeu)  	|
 | Type du résultat 	| HTML/CSS   	|
 | Contrôleur       	|            	|
 | Vue              	| game.index 	|
