@@ -1,8 +1,9 @@
 # Routes Standard
+## Page principale
 
 | GET              	| /          	|
 |------------------	|------------	|
-| Description      	| Renvoie    	|
+| Description      	| Affiche la page principale (La page de jeu   	|
 | Type du résultat 	| HTML/CSS   	|
 | Contrôleur       	|            	|
 | Vue              	| game.index 	|
@@ -10,7 +11,7 @@
 | Réussite         	|            	|
 | Echec            	|            	|
 
-- GET / : Page principale, permettant de jouer au jeu. (Retourne la vue game.index)
+
 - GET /login : Page de connexion (Retourne la vue user.login)
 - POST /validate_login : Route de validation de connexion (Fonction login de UserController)
 
