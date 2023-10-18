@@ -1,6 +1,6 @@
 # Routes Standard
 ## Page principale
-
+IMPLEMENTE: OUI
 | GET              	| /          	|
 |------------------	|------------	|
 | Description      	| Affiche la page principale (La page de jeu)  	|
@@ -9,6 +9,7 @@
 | Vue              	| game.index 	|
 
 ## Connexion
+IMPLEMENTE: NON
 | GET              	| /login                             	|
 |------------------	|------------------------------------	|
 | Description      	| Affiche le formulaire de connexion 	|
@@ -16,6 +17,7 @@
 | Contrôleur       	| LoginController                    	|
 | Vue              	| login.index                        	|
 
+IMPLEMENTE: NON
 | POST             	| /validate_login                       	|
 |------------------	|---------------------------------------	|
 | Description      	| Valide la connexion de l'utilisateur  	|
@@ -29,6 +31,7 @@
 
 # Routes resources (CRUD laravel)
 ## Users
+IMPLEMENTE: NON
 | GET              	| /users/create                       	|
 |------------------	|-------------------------------------	|
 | Description      	| Affiche le formulaire d'inscription 	|
@@ -36,6 +39,7 @@
 | Contrôleur       	| UserController                      	|
 | Vue              	| user.create                         	|
 
+IMPLEMENTE: NON
 | POST             	| /users/                                          	|
 |------------------	|--------------------------------------------------	|
 | Description      	| Affiche le formulaire d'inscription              	|
@@ -45,8 +49,28 @@
 | Réussite         	| Redirection vers /                     	        |
 | Echec            	| Redirection vers /users/create                        |
 
+
 ## Song Requests
-- GET /song_requests/create : Page de création d'une proposition de musique (Retourne la vue request.create)
-- POST /song_requests : Route de validation de création d'une requête
+IMPLEMENTE: OUI
+| GET              	| /song_requests/create                           	|
+|------------------	|-------------------------------------------------	|
+| Description      	| Affiche le formulaire de proposition de musique 	|
+| Type du résultat 	| HTML                                            	|
+| Contrôleur       	| RequestController                               	|
+| Vue              	| request.create                                  	|
+| Paramètres       	|                                                 	|
+| Réussite         	|                                                 	|
+| Echec            	|                                                 	|
+
+IMPLEMENTE: OUI
+| POST             	| /song_requests                          	|
+|------------------	|-----------------------------------------	|
+| Description      	| Valide le formulaire de proposition     	|
+| Type du résultat 	| Redirection                             	|
+| Contrôleur       	| RequestController                       	|
+| Vue              	|                                         	|
+| Paramètres       	| song_name: string ; artist_name: string 	|
+| Réussite         	| Redirection /                           	|
+| Echec            	| Redirection /song_requests/create       	|
 
 # Routes AJAX
