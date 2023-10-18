@@ -38,7 +38,7 @@
 | Description      	| Affiche le formulaire d'inscription              	|
 | Type du résultat 	| Redirection                                      	|
 | Contrôleur       	| UserController                                   	|
-| Paramètres       	| username: string | password : string 	|
+| Paramètres       	| username: string \n password : string 	|
 | Réussite         	| Redirection vers /                     	        |
 | Echec            	| Redirection vers /users/create                        |
 
