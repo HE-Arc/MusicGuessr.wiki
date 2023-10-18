@@ -22,6 +22,26 @@
 | Type du résultat 	| Redirection                           	|
 | Contrôleur       	| LoginController                       	|
 | Paramètres       	| username : string p a s sword: string 	|
+| Réussite              | Redirection vers /          |
+| Echec                 | Redirection vers /login
+
+## Inscription
+| GET              	| /users/create                       	|
+|------------------	|-------------------------------------	|
+| Description      	| Affiche le formulaire d'inscription 	|
+| Type du résultat 	| HTML/CSS                            	|
+| Contrôleur       	| UserController                      	|
+| Vue              	| user.create                         	|
+
+| POST             	| /users/                                          	|
+|------------------	|--------------------------------------------------	|
+| Description      	| Affiche le formulaire d'inscription              	|
+| Type du résultat 	| Redirection                                      	|
+| Contrôleur       	| UserController                                   	|
+| Paramètres       	| username: string p a s s w o r d :   s t r i n g 	|
+| Réussite         	| Redirection vers /                     	        |
+| Echec            	| Redirection vers /users/create                        |
+
 
 # Routes resources (CRUD laravel)
 - GET /song_requests/create : Page de création d'une proposition de musique (Retourne la vue request.create)
