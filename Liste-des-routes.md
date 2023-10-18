@@ -74,3 +74,13 @@ IMPLEMENTE: OUI
 | Echec            	| Redirection /song_requests/create       	|
 
 # Routes AJAX
+## Obtention des musiques dont le nom commence par une string donnée
+| GET              	| /get_song_beginning_with/{search_string}            	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Obtient les musiques commençant par le string donné 	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| RequestController                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| Directement dans l'URL: search_string               	|
+| Réussite         	| #TODO                                               	|
+| Echec            	| #TODO                                               	|
