@@ -21,10 +21,7 @@
 | Description      	| Valide la connexion de l'utilisateur  	|
 | Type du résultat 	| Redirection                           	|
 | Contrôleur       	| LoginController                       	|
-| Vue              	|                                       	|
 | Paramètres       	| username : string p a s sword: string 	|
-| Réussite         	|                                       	|
-| Echec            	|                                       	|
 
 # Routes resources (CRUD laravel)
 - GET /song_requests/create : Page de création d'une proposition de musique (Retourne la vue request.create)
