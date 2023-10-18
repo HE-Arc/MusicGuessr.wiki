@@ -5,11 +5,8 @@
 |------------------	|------------	|
 | Description      	| Affiche la page principale (La page de jeu)  	|
 | Type du résultat 	| HTML/CSS   	|
-| Contrôleur       	|            	|
+| Contrôleur       	|      -      	|
 | Vue              	| game.index 	|
-| Paramètres       	|            	|
-| Réussite         	|            	|
-| Echec            	|            	|
 
 
 - GET /login : Page de connexion (Retourne la vue user.login)
