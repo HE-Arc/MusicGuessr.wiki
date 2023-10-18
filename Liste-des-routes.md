@@ -29,8 +29,6 @@
 
 # Routes resources (CRUD laravel)
 ## Users
-
-## Inscription
 | GET              	| /users/create                       	|
 |------------------	|-------------------------------------	|
 | Description      	| Affiche le formulaire d'inscription 	|
