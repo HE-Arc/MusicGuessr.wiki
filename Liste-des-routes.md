@@ -25,6 +25,11 @@
 | Réussite              | Redirection vers /          |
 | Echec                 | Redirection vers /login
 
+
+
+# Routes resources (CRUD laravel)
+## Users
+
 ## Inscription
 | GET              	| /users/create                       	|
 |------------------	|-------------------------------------	|
@@ -42,8 +47,7 @@
 | Réussite         	| Redirection vers /                     	        |
 | Echec            	| Redirection vers /users/create                        |
 
-
-# Routes resources (CRUD laravel)
+## Song Requests
 - GET /song_requests/create : Page de création d'une proposition de musique (Retourne la vue request.create)
 - POST /song_requests : Route de validation de création d'une requête
 
