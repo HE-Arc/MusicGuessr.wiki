@@ -8,9 +8,23 @@
 | Contrôleur       	|      -      	|
 | Vue              	| game.index 	|
 
+## Connexion
+| GET              	| /login                             	|
+|------------------	|------------------------------------	|
+| Description      	| Affiche le formulaire de connexion 	|
+| Type du résultat 	| HTML/CSS                           	|
+| Contrôleur       	| LoginController                    	|
+| Vue              	| login.index                        	|
 
-- GET /login : Page de connexion (Retourne la vue user.login)
-- POST /validate_login : Route de validation de connexion (Fonction login de UserController)
+| POST             	| /validate_login                       	|
+|------------------	|---------------------------------------	|
+| Description      	| Valide la connexion de l'utilisateur  	|
+| Type du résultat 	| Redirection                           	|
+| Contrôleur       	| LoginController                       	|
+| Vue              	|                                       	|
+| Paramètres       	| username : string p a s sword: string 	|
+| Réussite         	|                                       	|
+| Echec            	|                                       	|
 
 # Routes resources (CRUD laravel)
 - GET /song_requests/create : Page de création d'une proposition de musique (Retourne la vue request.create)
