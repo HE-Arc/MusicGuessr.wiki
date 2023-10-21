@@ -96,6 +96,7 @@ IMPLEMENTE: OUI
 | Vue              	|                                                     	|
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
+### Exemple de réponse
 [<br/>
 {<br/>
 "id":51,<br/>
