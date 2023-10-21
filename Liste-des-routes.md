@@ -76,7 +76,7 @@ IMPLEMENTE: OUI
 # Routes AJAX
 ## Obtention des musiques dont le nom commence par une string donnée
 IMPLEMENTE: OUI
-| GET              	| /get_song_beginning_with/{search_string}            	|
+| GET              	| /song_beginning_with/{search_string}            	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
 | Type du résultat 	| JSON                                                	|
@@ -120,7 +120,7 @@ Renvoie un tableau de points communs entre les chansons
 
 ## Obtention du tableau de comparaison de musique
 IMPLEMENTE: OUI
-| GET              	| /song_beginning_with/{search_string}            	|
+| GET              	| /comparison_with_answer_song            	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
 | Type du résultat 	| JSON                                                	|
