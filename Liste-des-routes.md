@@ -95,5 +95,9 @@ IMPLEMENTE: OUI
 | Contrôleur       	| RequestController                                   	|
 | Vue              	|                                                     	|
 | Paramètres       	| Directement dans l'URL: search_string               	|
-| Réponse exemple       | [{"id":51,"spotify_id":"4cKGldbhGJniI8BrB3K6tb","year":2000,"track_name":"Everything You Want","track_popularity":65,"album_id":46,"artist_id":44,"duration_ms":257067,"loudness":-6.39,"danceability":0.64,"energy":0.76,"key":3,"tempo":93.9,"acousticness":0.05,"speechiness":0.03}, ...]                                              	|
+| Réponse exemple       | [
+{
+"id":51,
+"spotify_id":"4cKGldbhGJniI8BrB3K6tb",
+"year":2000,"track_name":"Everything You Want","track_popularity":65,"album_id":46,"artist_id":44,"duration_ms":257067,"loudness":-6.39,"danceability":0.64,"energy":0.76,"key":3,"tempo":93.9,"acousticness":0.05,"speechiness":0.03}, ...]                                              	|
 | Echec            	| [] (tableau vide)|
