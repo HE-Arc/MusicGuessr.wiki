@@ -97,7 +97,20 @@ IMPLEMENTE: OUI
 "key":-1,<br/>
 "tempo":1,<br/>
 "acousticness":-1,<br/>
-"speechiness":1}
+"speechiness":1
+}
+
+### Explication de la réponse:
+Renvoie un tableau des points communs entre les chansons
+Éléments :
+- isSame : booléen - vrai si les chansons sont identiques
+- artiste : int|null - identifiant de l'artiste si les chansons ont le même artiste, null sinon
+- album : int|null - identifiant de l'album si les chansons ont le même album, null sinon
+- année : int - 0 en cas de même année, 1 si la réponse est plus récente, -1 si la réponse est plus ancienne
+- durée_ms : int - 0 en cas de même durée, 1 si la réponse est plus longue, -1 si la réponse est plus courte
+- loudness : int - 0 en cas de même volume sonore, 1 si la réponse est plus fort, -1 si la réponse est plus silencieux
+- danceabilité : int - 0 en cas de même niveau de danseabilité, 1 si la réponse est plus dansable, -1 si la réponse est moins dansable.
+
 
 ## Obtention du tableau de comparaison de musique
 IMPLEMENTE: OUI
