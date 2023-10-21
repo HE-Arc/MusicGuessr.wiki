@@ -101,15 +101,21 @@ IMPLEMENTE: OUI
 }
 
 ### Explication de la réponse:
-Renvoie un tableau des points communs entre les chansons
+Renvoie un tableau de points communs entre les chansons
 Éléments :
 - isSame : booléen - vrai si les chansons sont identiques
 - artiste : int|null - identifiant de l'artiste si les chansons ont le même artiste, null sinon
 - album : int|null - identifiant de l'album si les chansons ont le même album, null sinon
-- année : int - 0 en cas de même année, 1 si la réponse est plus récente, -1 si la réponse est plus ancienne
-- durée_ms : int - 0 en cas de même durée, 1 si la réponse est plus longue, -1 si la réponse est plus courte
+- year: int - 0 en cas de même année, 1 si la réponse est plus récente, -1 si la réponse est plus ancienne
+- duration_ms: int - 0 en cas de même durée, 1 si la réponse est plus longue, -1 si la réponse est plus courte
 - loudness : int - 0 en cas de même volume sonore, 1 si la réponse est plus fort, -1 si la réponse est plus silencieux
-- danceabilité : int - 0 en cas de même niveau de danseabilité, 1 si la réponse est plus dansable, -1 si la réponse est moins dansable.
+- danceability: int - 0 en cas de même niveau de danseabilité, 1 si la réponse est plus dansable, -1 si la réponse est moins dansable.
+- energy: int - 0 en cas de même énergie, 1 si la réponse est plus énergétique, -1 si la réponse est moins énergétique.
+- key: int - 0 en cas de même tonalité, 1 si la réponse est dans une tonalité plus élevée, -1 si la réponse est dans une tonalité plus basse.
+- tempo : int - 0 en cas de même tempo, 1 si la réponse est plus rapide, -1 si la réponse est plus lente.
+- acousticness: int - 0 en cas de même acoustique, 1 si la réponse est plus acoustique, -1 si la réponse est moins acoustique.
+- speechiness: int - 0 en cas de même expressivité, 1 si la réponse est plus expressive, -1 si la réponse est moins expressive.
+
 
 
 ## Obtention du tableau de comparaison de musique
