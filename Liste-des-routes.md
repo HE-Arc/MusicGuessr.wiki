@@ -83,8 +83,21 @@ IMPLEMENTE: OUI
 | Contrôleur       	| RequestController                                   	|
 | Vue              	|                                                     	|
 | Paramètres       	| Directement dans l'URL: search_string               	|
-| Réussite         	| #TODO                                               	|
-| Echec            	| #TODO                                               	|
+
+### Exemple de réponse
+{<br/>
+"isSame":false,<br/>
+"artist":null,<br/>
+"album":null,<br/>
+"year":-1,<br/>
+"duration_ms":-1,<br/>
+"loudness":1,<br/>
+"danceability":-1,<br/>
+"energy":1,<br/>
+"key":-1,<br/>
+"tempo":1,<br/>
+"acousticness":-1,<br/>
+"speechiness":1}
 
 ## Obtention du tableau de comparaison de musique
 IMPLEMENTE: OUI
