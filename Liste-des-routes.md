@@ -102,16 +102,16 @@ IMPLEMENTE: OUI
 "spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
 "year":2000,"track_name":"Everything You Want",<br/>
 "track_popularity":65,<br/>
-"album_id":46,
-"artist_id":44,
-"duration_ms":257067,
-"loudness":-6.39,
-"danceability":0.64,
-"energy":0.76,
-"key":3,
-"tempo":93.9,
-"acousticness":0.05,
-"speechiness":0.03
-}, 
-...
-]
+"album_id":46,<br/>
+"artist_id":44,<br/>
+"duration_ms":257067,<br/>
+"loudness":-6.39,<br/>
+"danceability":0.64,<br/>
+"energy":0.76,<br/>
+"key":3,<br/>
+"tempo":93.9,<br/>
+"acousticness":0.05,<br/>
+"speechiness":0.03<br/>
+}, <br/>
+...<br/>
+]<br/>
