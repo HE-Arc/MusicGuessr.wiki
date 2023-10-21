@@ -96,12 +96,12 @@ IMPLEMENTE: OUI
 | Vue              	|                                                     	|
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
-[
-{
-"id":51,
-"spotify_id":"4cKGldbhGJniI8BrB3K6tb",
-"year":2000,"track_name":"Everything You Want",
-"track_popularity":65,
+[<br/>
+{<br/>
+"id":51,<br/>
+"spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
+"year":2000,"track_name":"Everything You Want",<br/>
+"track_popularity":65,<br/>
 "album_id":46,
 "artist_id":44,
 "duration_ms":257067,
