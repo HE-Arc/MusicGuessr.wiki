@@ -29,7 +29,7 @@ IMPLEMENTE: NON
 
 
 
-# Routes resources (CRUD laravel)
+# REST routes (Laravel resources)
 ## Users
 IMPLEMENTE: NON
 | GET              	| /users/create                       	|
