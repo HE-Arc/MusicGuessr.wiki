@@ -74,6 +74,21 @@ IMPLEMENTE: OUI
 | Echec            	| Redirection /song_requests/create       	|
 
 # Routes AJAX
+## Obtention des champs recherché
+IMPLEMENTE: NON
+| GET              	| /song_field_quantity/            	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Cette route permet de connaître la quantité de champ à deviner. |
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| ?                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| ?               	|
+
+{<\br>
+track_name_letters_nb: 12, <\br>
+artist_genres_nb: 4, <\br>
+}
+
 ## Obtention des musiques dont le nom commence par une string donnée
 IMPLEMENTE: OUI
 | GET              	| /song_beginning_with/{search_string}            	|
@@ -133,7 +148,8 @@ IMPLEMENTE: OUI
 {<br/>
 "id":51,<br/>
 "spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
-"year":2000,"track_name":"Everything You Want",<br/>
+"year":2000,<br/>
+"track_name":"Everything You Want",<br/>
 "track_popularity":65,<br/>
 "album_id":46,<br/>
 "artist_id":44,<br/>
