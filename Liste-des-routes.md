@@ -100,6 +100,41 @@ IMPLEMENTE: OUI
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
 ### Exemple de réponse
+[<br/>
+{<br/>
+"id":51,<br/>
+"spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
+"year":2000,<br/>
+"track_name":"Everything You Want",<br/>
+"track_popularity":65,<br/>
+"album_id":46,<br/>
+"artist_id":44,<br/>
+"duration_ms":257067,<br/>
+"loudness":-6.39,<br/>
+"danceability":0.64,<br/>
+"energy":0.76,<br/>
+"key":3,<br/>
+"tempo":93.9,<br/>
+"acousticness":0.05,<br/>
+"speechiness":0.03<br/>
+}, <br/>
+...<br/>
+]<br/>
+
+
+
+## Obtention du tableau de comparaison de musique
+IMPLEMENTE: OUI
+| GET              	| /comparison_with_answer_song            	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Obtient les musiques commençant par le string donné 	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| RequestController                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| Directement dans l'URL: search_string               	|
+
+### Exemple de réponse
+
 {<br/>
 "isSame":false,<br/>
 "artist":null,<br/>
@@ -131,36 +166,3 @@ Renvoie un tableau de points communs entre les chansons
 - acousticness: int - 0 en cas de même acoustique, 1 si la réponse est plus acoustique, -1 si la réponse est moins acoustique.
 - speechiness: int - 0 en cas de même expressivité, 1 si la réponse est plus expressive, -1 si la réponse est moins expressive.
 
-
-
-## Obtention du tableau de comparaison de musique
-IMPLEMENTE: OUI
-| GET              	| /comparison_with_answer_song            	|
-|------------------	|-----------------------------------------------------	|
-| Description      	| Obtient les musiques commençant par le string donné 	|
-| Type du résultat 	| JSON                                                	|
-| Contrôleur       	| RequestController                                   	|
-| Vue              	|                                                     	|
-| Paramètres       	| Directement dans l'URL: search_string               	|
-
-### Exemple de réponse
-[<br/>
-{<br/>
-"id":51,<br/>
-"spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
-"year":2000,<br/>
-"track_name":"Everything You Want",<br/>
-"track_popularity":65,<br/>
-"album_id":46,<br/>
-"artist_id":44,<br/>
-"duration_ms":257067,<br/>
-"loudness":-6.39,<br/>
-"danceability":0.64,<br/>
-"energy":0.76,<br/>
-"key":3,<br/>
-"tempo":93.9,<br/>
-"acousticness":0.05,<br/>
-"speechiness":0.03<br/>
-}, <br/>
-...<br/>
-]<br/>
