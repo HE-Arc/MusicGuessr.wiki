@@ -176,7 +176,6 @@ IMPLEMENTE: OUI
 }
 
 ### Explication de la réponse:
-Je m'excuse pour la confusion. Voici la documentation avec des tirets au lieu des points de la liste à puce :
 Retourne un tableau des points communs entre les chansons, avec les éléments suivants :
   - isSame: booléen - vrai si les chansons sont identiques.
   - artist_comparison: int|null - identifiant de l'artiste si les chansons ont le même artiste, sinon null.
