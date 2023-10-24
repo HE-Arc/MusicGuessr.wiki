@@ -148,8 +148,9 @@ IMPLEMENTE: OUI
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
 ### Exemple de réponse
-
+#### Réussite
 {  
+"status":"success",  
 "isSame":false,  
 "artist_comparison":null,  
 "album_comparison":null,  
@@ -179,6 +180,9 @@ IMPLEMENTE: OUI
 "album_name":"Teenage Dream: The Complete Confection",  
 "nb_genres":2  
 }
+
+#### Echec
+{"status":"error","message":"No answer song in session."}
 
 ### Explication de la réponse:
 Retourne un tableau des points communs entre les chansons, avec les éléments suivants:
