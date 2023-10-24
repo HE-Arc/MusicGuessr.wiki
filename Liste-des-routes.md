@@ -144,34 +144,66 @@ IMPLEMENTE: OUI
 
 ### Exemple de réponse
 
-{<br/>
-"isSame":false,<br/>
-"artist":null,<br/>
-"album":null,<br/>
-"year":-1,<br/>
-"duration_ms":-1,<br/>
-"loudness":1,<br/>
-"danceability":-1,<br/>
-"energy":1,<br/>
-"key":-1,<br/>
-"tempo":1,<br/>
-"acousticness":-1,<br/>
-"speechiness":1
+{  
+"isSame":false,  
+"artist_comparison":null,  
+"album_comparison":null,  
+"year_comparison":1,  
+"duration_ms_comparison":-1,  
+"loudness_comparison":1,  
+"danceability_comparison":1,  
+"energy_comparison":1,  
+"key_comparison":-1,  
+"tempo_comparison":1,  
+"acousticness_comparison":-1,  
+"speechiness_comparison":1,  
+"common_genres":[],   
+"popularity_comparison":1,  
+"year":2010,  
+"duration_ms":234653,  
+"loudness":-3.73,  
+"danceability":0.79,  
+"energy":0.75,  
+"key":0,  
+"tempo":125.01,  
+"acousticness":0,  
+"speechiness":0.06,  
+"popularity":77,  
+"name":"California Gurls",  
+"artist_name":"Katy Perry",  
+"album_name":"Teenage Dream: The Complete Confection",  
+"nb_genres":2  
 }
 
 ### Explication de la réponse:
-Renvoie un tableau de points communs entre les chansons
-Éléments :
-- isSame : booléen - vrai si les chansons sont identiques
-- artiste : int|null - identifiant de l'artiste si les chansons ont le même artiste, null sinon
-- album : int|null - identifiant de l'album si les chansons ont le même album, null sinon
-- year: int - 0 en cas de même année, 1 si la réponse est plus récente, -1 si la réponse est plus ancienne
-- duration_ms: int - 0 en cas de même durée, 1 si la réponse est plus longue, -1 si la réponse est plus courte
-- loudness : int - 0 en cas de même volume sonore, 1 si la réponse est plus fort, -1 si la réponse est plus silencieux
-- danceability: int - 0 en cas de même niveau de danseabilité, 1 si la réponse est plus dansable, -1 si la réponse est moins dansable.
-- energy: int - 0 en cas de même énergie, 1 si la réponse est plus énergétique, -1 si la réponse est moins énergétique.
-- key: int - 0 en cas de même tonalité, 1 si la réponse est dans une tonalité plus élevée, -1 si la réponse est dans une tonalité plus basse.
-- tempo : int - 0 en cas de même tempo, 1 si la réponse est plus rapide, -1 si la réponse est plus lente.
-- acousticness: int - 0 en cas de même acoustique, 1 si la réponse est plus acoustique, -1 si la réponse est moins acoustique.
-- speechiness: int - 0 en cas de même expressivité, 1 si la réponse est plus expressive, -1 si la réponse est moins expressive.
+Je m'excuse pour la confusion. Voici la documentation avec des tirets au lieu des points de la liste à puce :
+Retourne un tableau des points communs entre les chansons, avec les éléments suivants :
+  - isSame: booléen - vrai si les chansons sont identiques.
+  - artist_comparison: int|null - identifiant de l'artiste si les chansons ont le même artiste, sinon null.
+  - album_comparison: int|null - identifiant de l'album si les chansons ont le même album, sinon null.
+  - year_comparison: int - 0 s'il s'agit de la même année, 1 si la réponse est plus récente, -1 si la réponse est plus ancienne.
+  - duration_ms_comparison: int - 0 si la durée est la même, 1 si la réponse est plus longue, -1 si la réponse est plus courte.
+  - loudness_comparison: int - 0 si la sonorité est la même, 1 si la réponse est plus forte, -1 si la réponse est plus douce.
+  - danceability_comparison: int - 0 si la danseabilité est la même, 1 si la réponse est plus dansante, -1 si la réponse est moins dansante.
+  - energy_comparison: int - 0 si l'énergie est la même, 1 si la réponse est plus énergique, -1 si la réponse est moins énergique.
+  - key_comparison: int - 0 si la tonalité est la même, 1 si la réponse est dans une tonalité plus élevée, -1 si la réponse est dans une tonalité plus basse.
+  - tempo_comparison: int - 0 si le tempo est le même, 1 si la réponse est plus rapide, -1 si la réponse est plus lente.
+  - acousticness_comparison: int - 0 si l'acoustique est la même, 1 si la réponse est plus acoustique, -1 si la réponse est moins acoustique.
+  - speechiness_comparison: int - 0 si la parole est la même, 1 si la réponse est plus parlée, -1 si la réponse est moins parlée.
+  - comment_genres: tableau - tableau des genres communs entre les artistes.
+  - popularity_comparison: int - 0 si la popularité est la même, 1 si la réponse est plus populaire, -1 si la réponse est moins populaire.
+  - year: int - année de la chanson donnée.
+  - duration_ms: int - durée de la chanson donnée en millisecondes.
+  - loudness: float - sonorité de la chanson donnée en décibels.
+  - danceability: float - danseabilité de la chanson donnée.
+  - energy: float - énergie de la chanson donnée.
+  - key: int - tonalité de la chanson donnée.
+  - tempo: float - tempo de la chanson donnée.
+  - acousticness: float - acoustique de la chanson donnée.
+  - speechiness: float - parole de la chanson donnée.
+  - popularity: int - popularité de la chanson donnée.
+  - name: chaîne de caractères - nom de la chanson donnée.
+  - artist_name: chaîne de caractères - nom de l'artiste de la chanson donnée.
+  - album_name: chaîne de caractères - nom de l'album de la chanson donnée.
+  - nb_genres: int - nombre de genres de l'artiste de la chanson de réponse.
 
