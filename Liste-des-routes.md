@@ -176,7 +176,7 @@ IMPLEMENTE: OUI
 }
 
 ### Explication de la réponse:
-Retourne un tableau des points communs entre les chansons, avec les éléments suivants :
+Retourne un tableau des points communs entre les chansons, avec les éléments suivants:
   - isSame: booléen - vrai si les chansons sont identiques.
   - artist_comparison: int|null - identifiant de l'artiste si les chansons ont le même artiste, sinon null.
   - album_comparison: int|null - identifiant de l'album si les chansons ont le même album, sinon null.
