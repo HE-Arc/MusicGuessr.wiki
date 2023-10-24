@@ -84,7 +84,14 @@ IMPLEMENTE: NON
 | Vue              	|                                                     	|
 | Paramètres       	|           	|
 
+### Exemple de réponse
 {
+"status":"success",  
+"title_length":16,  
+"artist_length":8,  
+"album_length":14,  
+"nb_artist_genre":4  
+}
 
 
 ## Obtention des musiques dont le nom commence par une string donnée
