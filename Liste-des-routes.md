@@ -76,18 +76,16 @@ IMPLEMENTE: OUI
 # Routes AJAX
 ## Obtention des champs recherché
 IMPLEMENTE: NON
-| GET              	| /song_field_quantity/            	|
+| POST              	| /start_game                                   	|
 |------------------	|-----------------------------------------------------	|
-| Description      	| Cette route permet de connaître la quantité de champ à deviner. |
+| Description      	| Cette route permet d'obtenir les informations initiales sur la musique à deviner |
 | Type du résultat 	| JSON                                                	|
-| Contrôleur       	| ?                                   	|
+| Contrôleur       	| SongController                                	|
 | Vue              	|                                                     	|
-| Paramètres       	| ?               	|
+| Paramètres       	|           	|
 
-{<\br>
-track_name_letters_nb: 12, <\br>
-artist_genres_nb: 4, <\br>
-}
+{
+
 
 ## Obtention des musiques dont le nom commence par une string donnée
 IMPLEMENTE: OUI
