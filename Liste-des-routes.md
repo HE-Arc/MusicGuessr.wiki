@@ -100,26 +100,14 @@ IMPLEMENTE: OUI
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
 ### Exemple de réponse
-[<br/>
-{<br/>
-"id":51,<br/>
-"spotify_id":"4cKGldbhGJniI8BrB3K6tb",<br/>
-"year":2000,<br/>
-"track_name":"Everything You Want",<br/>
-"track_popularity":65,<br/>
-"album_id":46,<br/>
-"artist_id":44,<br/>
-"duration_ms":257067,<br/>
-"loudness":-6.39,<br/>
-"danceability":0.64,<br/>
-"energy":0.76,<br/>
-"key":3,<br/>
-"tempo":93.9,<br/>
-"acousticness":0.05,<br/>
-"speechiness":0.03<br/>
-}, <br/>
-...<br/>
-]<br/>
+[  
+{  
+"id":536,  
+"spotify_id":"7G6l2FtQyRhQgYgut2I6i8",  
+"year":2005,  
+"track_name":"As Good As I Once Was","track_popularity":73,"album_id":395,"artist_id":302,"duration_ms":227840,"loudness":-4.46,"danceability":0.68,"energy":0.87,"key":5,"tempo":119.08,"acousticness":0.27,"speechiness":0.04,"artist_name":"Toby Keith","album_name":"Honkytonk University","artist_genres":[{"genre_id":9,"genre_name":"contemporary country"},{"genre_id":10,"genre_name":"country"},{"genre_id":12,"genre_name":"country road"},{"genre_id":205,"genre_name":"classic oklahoma country"}]}
+,  
+...]  
 
 
 
