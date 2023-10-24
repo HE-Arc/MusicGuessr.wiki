@@ -100,13 +100,34 @@ IMPLEMENTE: OUI
 | Paramètres       	| Directement dans l'URL: search_string               	|
 
 ### Exemple de réponse
-[  
-{  
+[{  
 "id":536,  
 "spotify_id":"7G6l2FtQyRhQgYgut2I6i8",  
 "year":2005,  
-"track_name":"As Good As I Once Was","track_popularity":73,"album_id":395,"artist_id":302,"duration_ms":227840,"loudness":-4.46,"danceability":0.68,"energy":0.87,"key":5,"tempo":119.08,"acousticness":0.27,"speechiness":0.04,"artist_name":"Toby Keith","album_name":"Honkytonk University","artist_genres":[{"genre_id":9,"genre_name":"contemporary country"},{"genre_id":10,"genre_name":"country"},{"genre_id":12,"genre_name":"country road"},{"genre_id":205,"genre_name":"classic oklahoma country"}]}
-,  
+"track_name":"As Good As I Once Was",  
+"track_popularity":73,  
+"album_id":395,  
+"artist_id":302,  
+"duration_ms":227840,  
+"loudness":-4.46,  
+"danceability":0.68,  
+"energy":0.87,  
+"key":5,  
+tempo":119.08,  
+"acousticness":0.27,  
+"speechiness":0.04,  
+"artist_name":"Toby Keith",  
+"album_name":"Honkytonk University",  
+"artist_genres":[  
+    {"genre_id":9,  
+     "genre_name":"contemporary country"},  
+    {"genre_id":10,  
+     "genre_name":"country"},  
+    {"genre_id":12,  
+     "genre_name":"country road"},  
+    {"genre_id":205,  
+     "genre_name":"classic oklahoma country"}]
+},
 ...]  
 
 
