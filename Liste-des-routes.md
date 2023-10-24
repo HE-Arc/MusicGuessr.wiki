@@ -155,7 +155,7 @@ IMPLEMENTE: OUI
 "tempo_comparison":1,  
 "acousticness_comparison":-1,  
 "speechiness_comparison":1,  
-"common_genres":[],   
+"common_genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"}]   
 "popularity_comparison":1,  
 "year":2010,  
 "duration_ms":234653,  
