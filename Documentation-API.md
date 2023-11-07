@@ -75,7 +75,7 @@ IMPLEMENTE: OUI
 
 # Routes AJAX
 ## Obtention des champs recherché
-IMPLEMENTE: NON
+IMPLEMENTE: OUI
 | POST              	| /start_game                                   	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route permet d'obtenir les informations initiales sur la musique à deviner |
