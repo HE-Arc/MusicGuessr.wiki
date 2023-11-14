@@ -75,6 +75,22 @@ IMPLEMENTE: OUI
 
 # Routes AJAX
 ## Obtention des champs recherché
+IMPLEMENTE: NON
+| GET              	| /game_started                                   	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Cette route indique si la session existe et que la game est lancée |
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| ? |
+| Vue              	|                                                     	|
+| Paramètres       	|           	|
+
+### Exemple de réponse
+{
+"status":"success",
+"is_started": true
+}
+
+
 IMPLEMENTE: OUI
 | POST              	| /start_game                                   	|
 |------------------	|-----------------------------------------------------	|
