@@ -74,7 +74,7 @@ IMPLEMENTE: OUI
 | Echec            	| Redirection /song_requests/create       	|
 
 # Routes AJAX
-## Obtention des champs recherché
+## Savoir si le jeu à déjà commencé
 IMPLEMENTE: NON
 | GET              	| /game_started                                   	|
 |------------------	|-----------------------------------------------------	|
@@ -85,12 +85,12 @@ IMPLEMENTE: NON
 | Paramètres       	|           	|
 
 ### Exemple de réponse
-{
-"status":"success",
-"is_started": true
+{  
+"status":"success",  
+"is_started":true  
 }
 
-
+## Obtention des champs recherché
 IMPLEMENTE: OUI
 | POST              	| /start_game                                   	|
 |------------------	|-----------------------------------------------------	|
@@ -101,7 +101,7 @@ IMPLEMENTE: OUI
 | Paramètres       	|           	|
 
 ### Exemple de réponse
-{
+{  
 "status":"success",  
 "title_length":16,  
 "artist_length":8,  
