@@ -75,8 +75,8 @@ IMPLEMENTE: OUI
 
 # Routes AJAX
 ## Savoir si le jeu à déjà commencé
-IMPLEMENTE: NON
-| GET              	| /game_started                                   	|
+IMPLEMENTE: OUI
+| POST              	| /game_started                                   	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route indique si la session existe et que la game est lancée |
 | Type du résultat 	| JSON                                                	|
@@ -85,8 +85,7 @@ IMPLEMENTE: NON
 | Paramètres       	|           	|
 
 ### Exemple de réponse
-{  
-"status":"success",  
+{    
 "is_started":true  
 }
 
@@ -102,7 +101,6 @@ IMPLEMENTE: OUI
 
 ### Exemple de réponse
 {  
-"status":"success",  
 "title_length":16,  
 "artist_length":8,  
 "album_length":14,  
@@ -165,8 +163,7 @@ IMPLEMENTE: OUI
 
 ### Exemple de réponse
 #### Réussite
-{  
-"status":"success",  
+{   
 "isSame":false,  
 "artist_comparison":null,  
 "album_comparison":null,  
