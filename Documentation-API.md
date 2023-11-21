@@ -76,7 +76,7 @@ IMPLEMENTE: OUI
 # Routes AJAX
 ## Savoir si le jeu à déjà commencé
 IMPLEMENTE: OUI
-| POST              	| /game_started                                   	|
+| POST              	| /has_game_started                                   	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route indique si la session existe et que la game est lancée |
 | Type du résultat 	| JSON                                                	|
