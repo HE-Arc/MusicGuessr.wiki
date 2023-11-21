@@ -176,7 +176,8 @@ IMPLEMENTE: OUI
 "tempo_comparison":1,  
 "acousticness_comparison":-1,  
 "speechiness_comparison":1,  
-"common_genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"}]   
+"common_genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"}]
+"genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"},{"genre_id:":35,"genre_name":"edm"}]
 "popularity_comparison":1,  
 "year":2010,  
 "duration_ms":234653,  
