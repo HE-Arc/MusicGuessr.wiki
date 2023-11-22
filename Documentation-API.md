@@ -228,4 +228,5 @@ Retourne un tableau des points communs entre les chansons, avec les éléments s
   - artist_name: chaîne de caractères - nom de l'artiste de la chanson donnée.
   - album_name: chaîne de caractères - nom de l'album de la chanson donnée.
   - nb_genres: int - nombre de genres de l'artiste de la chanson de réponse.
+  - artist_genres: array - liste des genres de la chanson donnée.
 
