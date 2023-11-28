@@ -80,7 +80,7 @@ IMPLEMENTE: OUI
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route indique si la session existe et que la game est lancée |
 | Type du résultat 	| JSON                                                	|
-| Contrôleur       	| ? |
+| Contrôleur       	| GameController |
 | Vue              	|                                                     	|
 | Paramètres       	|           	|
 
@@ -107,6 +107,17 @@ IMPLEMENTE: OUI
 "nb_artist_genre":4  
 }
 
+## Arrêter la partie
+IMPLEMENTE: OUI
+| POST              	| /end_game         	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Arrête la partie.	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| GameController                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| Directement dans l'URL: search_string               	|
+
+Réponse vide, code 204 no content
 
 ## Obtention des musiques dont le nom commence par une string donnée
 IMPLEMENTE: OUI
@@ -114,9 +125,9 @@ IMPLEMENTE: OUI
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
 | Type du résultat 	| JSON                                                	|
-| Contrôleur       	| RequestController                                   	|
+| Contrôleur       	| SongController |
 | Vue              	|                                                     	|
-| Paramètres       	| Directement dans l'URL: search_string               	|
+| Paramètres       	|             	|
 
 ### Exemple de réponse
 [  
@@ -132,8 +143,6 @@ IMPLEMENTE: OUI
 "duration_ms":298899},  
 ...  
 ] 
-
-
 
 ## Obtention du tableau de comparaison de musique
 IMPLEMENTE: OUI
@@ -161,7 +170,7 @@ IMPLEMENTE: OUI
 "acousticness_comparison":-1,  
 "speechiness_comparison":1,  
 "common_genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"}]
-"genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"},{"genre_id:":35,"genre_name":"edm"}]
+"artist_genres":[{"genre_id:":2,"genre_name":"pop"},{"genre_id:":17,"genre_name":"dance pop"},{"genre_id:":35,"genre_name":"edm"}]
 "popularity_comparison":1,  
 "year":2010,  
 "duration_ms":234653,  
@@ -176,7 +185,8 @@ IMPLEMENTE: OUI
 "name":"California Gurls",  
 "artist_name":"Katy Perry",  
 "album_name":"Teenage Dream: The Complete Confection",  
-"nb_genres":2  
+"nb_genres":2,
+"spotify_id":"AJ33HAK2K3J39A9A"
 }
 
 #### Echec
@@ -213,4 +223,20 @@ Retourne un tableau des points communs entre les chansons, avec les éléments s
   - album_name: chaîne de caractères - nom de l'album de la chanson donnée.
   - nb_genres: int - nombre de genres de l'artiste de la chanson de réponse.
   - artist_genres: array - liste des genres de la chanson donnée.
+
+## Obtention d'une lettre de la musique réponse
+IMPLEMENTE: OUI
+| GET              	| /hint           	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Obtient le charactère demandé du titre de la réponse 	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| SongController                                   	|
+| Vue              	|                                                     	|
+| Paramètres       	| Dans le corps de la requête: index => index du charactère que l'on souhaite obtenir.         	|
+
+### Exemple de réponse:
+{
+index: 1,
+hint: "a"
+}
 
