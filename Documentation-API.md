@@ -226,7 +226,7 @@ Retourne un tableau des points communs entre les chansons, avec les éléments s
 
 ## Obtention d'une lettre de la musique réponse
 IMPLEMENTE: OUI
-| GET              	| /hint           	|
+| POST              	| /hint           	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient le charactère demandé du titre de la réponse 	|
 | Type du résultat 	| JSON                                                	|
@@ -239,4 +239,17 @@ IMPLEMENTE: OUI
 index: 1,
 hint: "a"
 }
+
+## Obtention du nombre d'essai utilisé pour la musique actuellement recherchée, ou la dernière musique recherchée
+IMPLEMENTE: OUI
+| POST              	| /nb_tries     	|
+|------------------	|-----------------------------------------------------	|
+| Description      	| Retourne le nombre d'essai actuel 	|
+| Type du résultat 	| JSON                                                	|
+| Contrôleur       	| GameController |
+### Exemple de réponse:
+{  
+nb_tries: 3  
+}
+
 
