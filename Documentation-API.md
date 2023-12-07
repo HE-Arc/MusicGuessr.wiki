@@ -1,6 +1,6 @@
 # Routes Standard
 ## Page principale
-IMPLEMENTE: OUI
+
 | GET              	| /          	|
 |------------------	|------------	|
 | Description      	| Affiche la page principale (La page de jeu)  	|
@@ -8,50 +8,8 @@ IMPLEMENTE: OUI
 | Contrôleur       	|      -      	|
 | Vue              	| game.index 	|
 
-## Connexion
-IMPLEMENTE: NON
-| GET              	| /login                             	|
-|------------------	|------------------------------------	|
-| Description      	| Affiche le formulaire de connexion 	|
-| Type du résultat 	| HTML/CSS                           	|
-| Contrôleur       	| LoginController                    	|
-| Vue              	| login.index                        	|
-
-IMPLEMENTE: NON
-| POST             	| /validate_login                       	|
-|------------------	|---------------------------------------	|
-| Description      	| Valide la connexion de l'utilisateur  	|
-| Type du résultat 	| Redirection                           	|
-| Contrôleur       	| LoginController                       	|
-| Paramètres       	| username : string ; passsword: string 	|
-| Réussite              | Redirection vers /          |
-| Echec                 | Redirection vers /login
-
-
-
-# REST routes (Laravel resources)
-## Users
-IMPLEMENTE: NON
-| GET              	| /users/create                       	|
-|------------------	|-------------------------------------	|
-| Description      	| Affiche le formulaire d'inscription 	|
-| Type du résultat 	| HTML/CSS                            	|
-| Contrôleur       	| UserController                      	|
-| Vue              	| user.create                         	|
-
-IMPLEMENTE: NON
-| POST             	| /users/                                          	|
-|------------------	|--------------------------------------------------	|
-| Description      	| Affiche le formulaire d'inscription              	|
-| Type du résultat 	| Redirection                                      	|
-| Contrôleur       	| UserController                                   	|
-| Paramètres       	| username: string ; password : string 	|
-| Réussite         	| Redirection vers /                     	        |
-| Echec            	| Redirection vers /users/create                        |
-
-
 ## Song Requests
-IMPLEMENTE: OUI
+
 | GET              	| /song_requests/create                           	|
 |------------------	|-------------------------------------------------	|
 | Description      	| Affiche le formulaire de proposition de musique 	|
@@ -62,7 +20,6 @@ IMPLEMENTE: OUI
 | Réussite         	|                                                 	|
 | Echec            	|                                                 	|
 
-IMPLEMENTE: OUI
 | POST             	| /song_requests                          	|
 |------------------	|-----------------------------------------	|
 | Description      	| Valide le formulaire de proposition     	|
@@ -75,7 +32,6 @@ IMPLEMENTE: OUI
 
 # Routes AJAX
 ## Savoir si le jeu à déjà commencé
-IMPLEMENTE: OUI
 | POST              	| /has_game_started                                   	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route indique si la session existe et que la game est lancée |
@@ -90,7 +46,7 @@ IMPLEMENTE: OUI
 }
 
 ## Obtention des champs recherché
-IMPLEMENTE: OUI
+
 | POST              	| /start_game                                   	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Cette route permet d'obtenir les informations initiales sur la musique à deviner |
@@ -108,7 +64,7 @@ IMPLEMENTE: OUI
 }
 
 ## Arrêter la partie
-IMPLEMENTE: OUI
+
 | POST              	| /end_game         	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Arrête la partie.	|
@@ -120,7 +76,7 @@ IMPLEMENTE: OUI
 Réponse vide, code 204 no content
 
 ## Obtention des musiques dont le nom commence par une string donnée
-IMPLEMENTE: OUI
+
 | GET              	| /song_beginning_with/{search_string}            	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
@@ -145,7 +101,7 @@ IMPLEMENTE: OUI
 ] 
 
 ## Obtention du tableau de comparaison de musique
-IMPLEMENTE: OUI
+
 | GET              	| /comparison_with_answer_song            	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient les musiques commençant par le string donné 	|
@@ -225,7 +181,7 @@ Retourne un tableau des points communs entre les chansons, avec les éléments s
   - artist_genres: array - liste des genres de la chanson donnée.
 
 ## Obtention d'une lettre de la musique réponse
-IMPLEMENTE: OUI
+
 | POST              	| /hint           	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Obtient le charactère demandé du titre de la réponse 	|
@@ -241,7 +197,7 @@ hint: "a"
 }
 
 ## Obtention du nombre d'essai utilisé pour la musique actuellement recherchée, ou la dernière musique recherchée
-IMPLEMENTE: OUI
+
 | POST              	| /nb_tries     	|
 |------------------	|-----------------------------------------------------	|
 | Description      	| Retourne le nombre d'essai actuel 	|
