@@ -7,4 +7,4 @@ MusicGuessr est une application web inspiré de [1jour1film](https://1jour1film.
 - [Diagramme de base de données](Diagramme-de-base-de-données)
 - [Documentation API](Documentation-API)
 - [Diagramme de classes](Diagramme-de-classes)
-- [Améliorations possibles](Améliorations possibles)
+- [Améliorations possibles](Améliorations-possibles)
