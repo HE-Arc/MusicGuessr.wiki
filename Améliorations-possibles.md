@@ -1,7 +1,7 @@
 
 ## Introduction
 
-Cette page vise à documenter les fonctionnalités que nous avions l'intention de mettre en œuvre, ainsi que celle découverte durant le développement, mais qui n'ont pas été réalisés en raison de contraintes temporelles. Bien que ces éléments n'aient pas été intégrés dans la version actuelle du projet, ils restent des points d'intérêt pour des développements futurs.
+Cette page vise à documenter les fonctionnalités que nous avions l'intention de mettre en œuvre, ainsi que celle découverte durant le développement, mais qui n'ont pas été réalisées en raison de contraintes temporelles. Bien que ces éléments n'aient pas été intégrés dans la version actuelle du projet, ils restent des points d'intérêt pour des développements futurs.
 
 ## Fonctionnalité :
 
@@ -13,4 +13,10 @@ Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix d
 
 ## Accessibilité 
 
-## Autres points ? 
+## Tests unitaires et de fonctionnalités
+Les tests utilisent actuellement la même base de donnée que l'environnement de développement.Il serait intéressant de changer cela pour 2 raisons:
+- Il se peut que l'environnement de développement contiennent des modifications à la base de données ou des entrées qui pourrait modifier le comportement des tests, que ce soit en faisant passer un test qui devrait échouer, ou l'inverse
+- A la fin des tests, les entrées créées durant le processus sont supprimées. Cependant, si un test échoue, l'entrée n'est pas supprimée, et persiste dans la base de donnée du développeur. Ce problème devrait aussi être reglé même si une autre base de donnée est utilisée.
+
+## Déploiement continu
+Une pipeline github d'intégration continue a été mise en place. Cependant, pour simplifier le processus de déploiement, il pourrait être intéressant d'ajouter une pipeline de déploiement continu qui permettrait de déployer l'application sur le serveur lorsqu'un changement est ajouté sur la branche principale
