@@ -11,6 +11,14 @@ L'un des objectifs que nous avions prévu était d'implémenter un système de m
 
 Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix de la bibliothèque de messagerie appropriée, la connexion avec celle-ci ainsi que l'intégration avec le processus de réinitialisation de mot de passe existant.
 
+### Indices
+
+Le système d'indice n'est pas encore totalement au point. Pour l'instant, à chaque tentative, une lettre du titre est révélée. 
+
+Si le titre est très long, la révélation d'une lettre n'aide pas beaucoup à deviner le titre. Au contraire, si le titre est très court, par exemple 4 lettres, il suffira d'effectuer seulement 4 tentatives pour découvrir le titre en entier.
+
+Pour solutionner ce problème, il faudrait fournir des indices proportionnellement à la taille du titre: un grand titre = beaucoup de lettres révélées, un petit titre = peu de lettres révélées.
+
 ## Accessibilité 
 
 ## Amélioration des processus de qualité du logiciel
