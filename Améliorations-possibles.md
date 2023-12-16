@@ -13,7 +13,7 @@ Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix d
 
 ## Accessibilité 
 
-## Amélioration des processus de qualité logicielle
+## Amélioration des processus de qualité du logiciel
 ### Tests unitaires et de fonctionnalités
 Les tests utilisent actuellement la même base de donnée que l'environnement de développement.Il serait intéressant de changer cela pour 2 raisons:
 - Il se peut que l'environnement de développement contiennent des modifications à la base de données ou des entrées qui pourrait modifier le comportement des tests, que ce soit en faisant passer un test qui devrait échouer, ou l'inverse
