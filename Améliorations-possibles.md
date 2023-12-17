@@ -21,6 +21,12 @@ Pour solutionner ce problème, il faudrait fournir des indices proportionnelleme
 
 ## Accessibilité 
 
+## Sécurité
+### Les indices
+la route POST /hint permet de demander une des lettres de la réponse. Cette route est utilisée pour donner des indices supplémentaire à un utilisateur et est appelée depuis la page en AJAX.
+Il serait possible pour un utilisateur d'en abuser, et de demander via un logiciel tier toutes les lettres de la réponse, et cela ne serait pas considéré comme des essais.
+Pour améliorer cela, il pourrait être intéressant de supprimer cette route, et de retourner des indices par la route utilisé pour les essais, de cette manière, l'utilisateur serait obligé de tester des musiques et d'augmenter son nombre d'essai pour obtenir des indices
+
 ## Amélioration des processus de qualité du logiciel
 ### Tests unitaires et de fonctionnalités
 Les tests utilisent actuellement la même base de donnée que l'environnement de développement.Il serait intéressant de changer cela pour 2 raisons:
