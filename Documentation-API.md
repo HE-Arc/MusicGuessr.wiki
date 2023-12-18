@@ -8,6 +8,42 @@
 | Contrôleur       	|      -      	|
 | Vue              	| game.index 	|
 
+## Register
+| GET              	| /register                   	|
+|------------------	|-------------------------------------------------	|
+| Description      	| Affiche le formulaire d'inscription pour un nouvel utilisateur 	|
+| Type du résultat 	| Vue HTML                                            	|
+| Contrôleur       	| RegisteredUserController                           	|
+| Vue              	| auth.register                                  	|
+
+| POST             	| /register                      	|
+|------------------	|-----------------------------------------	|
+| Description      	| Valide le formulaire d'inscription, crée un nouvel utilisateur  	|
+| Type du résultat 	| Redirection                             	|
+| Contrôleur       	| RegisteredUserController  |
+| Vue              	|                                         	|
+| Paramètres       	| name : string, email : email, password : password	|
+| Réussite         	| Redirection /dashboard                           	|
+| Echec            	| Redirection /register, avec message d'erreur     	|
+
+## Login
+| GET              	| /login|
+|------------------	|-------------------------------------------------	|
+| Description      	| Affiche le formulaire d'authentification              	|
+| Type du résultat 	| Vue HTML                                            	|
+| Contrôleur       	| AuthenticatedSessionController                        |
+| Vue              	| auth.login|
+
+| POST             	| /login|
+|------------------	|-----------------------------------------	|
+| Description      	| Valide le formulaire d'authentification 	|
+| Type du résultat 	| Redirection                             	|
+| Contrôleur       	| AuthenticatedSessionController                |
+| Vue              	|                                         	|
+| Paramètres       	| email : email, password : password	        |
+| Réussite         	| Redirection /dashboard                        |
+| Echec            	| Redirection /login, avec message d'erreur     	|
+
 ## Song Requests
 
 | GET              	| /song_requests/create                           	|
