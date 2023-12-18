@@ -5,12 +5,6 @@ Cette page vise à documenter les fonctionnalités que nous avions l'intention d
 
 ## Fonctionnalité :
 
-###  Système de Mail pour la Réinitialisation de Mot de Passe
-
-L'un des objectifs que nous avions prévu était d'implémenter un système de mail permettant d'envoyer des courriels de réinitialisation de mot de passe. Cette fonctionnalité aurait renforcé la sécurité en permettant une récupération sécurisée des comptes.
-
-Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix de la bibliothèque de messagerie appropriée, la connexion avec celle-ci ainsi que l'intégration avec le processus de réinitialisation de mot de passe existant.
-
 ### Indices
 
 Le système d'indice n'est pas encore totalement au point. Pour l'instant, à chaque tentative, une lettre du titre est révélée. 
@@ -21,11 +15,21 @@ Pour solutionner ce problème, il faudrait fournir des indices proportionnelleme
 
 ## Accessibilité 
 
+Suite à l'atelier animé par Mme Keller, il nous est apparu évident que notre application ne respecte pas les normes d'accessibilité essentielles. L'accessibilité revêt une importance capitale, car elle garantit que notre produit peut être utilisé par tous, indépendamment de leurs capacités physiques ou cognitives.
+
+L'une des pistes d'amélioration identifiées concerne particulièrement le choix des couleurs. En effet, en revisitant nos sélections chromatiques, nous pourrions améliorer les contrastes afin de rendre l'interface plus lisible et accessible pour un public plus large. Cette démarche contribuera non seulement à répondre aux normes, mais aussi à offrir une expérience utilisateur plus inclusive et satisfaisante pour tous les utilisateurs.
+
 ## Sécurité
 ### Les indices
 la route POST /hint permet de demander une des lettres de la réponse. Cette route est utilisée pour donner des indices supplémentaire à un utilisateur et est appelée depuis la page en AJAX.
 Il serait possible pour un utilisateur d'en abuser, et de demander via un logiciel tier toutes les lettres de la réponse, et cela ne serait pas considéré comme des essais.
 Pour améliorer cela, il pourrait être intéressant de supprimer cette route, et de retourner des indices par la route utilisé pour les essais, de cette manière, l'utilisateur serait obligé de tester des musiques et d'augmenter son nombre d'essai pour obtenir des indices
+
+###  Système de Mail pour la Réinitialisation de Mot de Passe
+
+L'un des objectifs que nous avions prévu était d'implémenter un système de mail permettant d'envoyer des courriels de réinitialisation de mot de passe. Cette fonctionnalité aurait renforcé la sécurité en permettant une récupération sécurisée des comptes.
+
+Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix de la bibliothèque de messagerie appropriée, la connexion avec celle-ci ainsi que l'intégration avec le processus de réinitialisation de mot de passe existant.
 
 ## Amélioration des processus de qualité du logiciel
 ### Tests unitaires et de fonctionnalités
