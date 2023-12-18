@@ -19,6 +19,8 @@ Suite à l'atelier animé par Mme Keller, il nous est apparu évident que notre 
 
 L'une des pistes d'amélioration identifiées concerne particulièrement le choix des couleurs. En effet, en revisitant nos sélections chromatiques, nous pourrions améliorer les contrastes afin de rendre l'interface plus lisible et accessible pour un public plus large. Cette démarche contribuera non seulement à répondre aux normes, mais aussi à offrir une expérience utilisateur plus inclusive et satisfaisante pour tous les utilisateurs.
 
+Un autre aspect crucial de l'accessibilité concerne la langue utilisée dans notre application. Bien que celle-ci soit en français, nous avons constaté que les messages d'erreur sont actuellement formulés en anglais. Il serait opportun d'envisager la traduction de ces messages en français, assurant ainsi une cohérence linguistique et une compréhension optimale pour tous les utilisateurs, indépendamment de leur maîtrise de l'anglais.
+
 ## Sécurité
 ### Les indices
 la route POST /hint permet de demander une des lettres de la réponse. Cette route est utilisée pour donner des indices supplémentaire à un utilisateur et est appelée depuis la page en AJAX.
@@ -33,9 +35,9 @@ Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix d
 
 ## Amélioration des processus de qualité du logiciel
 ### Tests unitaires et de fonctionnalités
-Les tests utilisent actuellement la même base de donnée que l'environnement de développement.Il serait intéressant de changer cela pour 2 raisons:
+Les tests utilisent actuellement la même base de donnée que l'environnement de développement .Il serait intéressant de changer cela pour 2 raisons:
 - Il se peut que l'environnement de développement contiennent des modifications à la base de données ou des entrées qui pourrait modifier le comportement des tests, que ce soit en faisant passer un test qui devrait échouer, ou l'inverse
-- A la fin des tests, les entrées créées durant le processus sont supprimées. Cependant, si un test échoue, l'entrée n'est pas supprimée, et persiste dans la base de donnée du développeur. Ce problème devrait aussi être reglé même si une autre base de donnée est utilisée.
+- A la fin des tests, les entrées créées durant le processus sont supprimées. Cependant, si un test échoue, l'entrée n'est pas supprimée, et persiste dans la base de donnée du développeur. Ce problème devrait aussi être réglé même si une autre base de donnée est utilisée.
 
 ### Déploiement continu
 Une pipeline github d'intégration continue a été mise en place. Cependant, pour simplifier le processus de déploiement, il pourrait être intéressant d'ajouter une pipeline de déploiement continu qui permettrait de déployer l'application sur le serveur lorsqu'un changement est ajouté sur la branche principale
