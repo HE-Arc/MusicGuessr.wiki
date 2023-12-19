@@ -1,1 +1,1 @@
-[musicguessr_presentation.pdf](https://github.com/HE-Arc/MusicGuessr/files/13713787/musicguessr_presentation.pdf)
+Vous pouvez cliquer sur le lien suivant pour télécharger la présentation en format pdf [musicguessr_presentation.pdf](https://github.com/HE-Arc/MusicGuessr/files/13713787/musicguessr_presentation.pdf)
