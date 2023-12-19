@@ -33,6 +33,9 @@ L'un des objectifs que nous avions prévu était d'implémenter un système de m
 
 Nous aurions souhaité implémenter la configuration du serveur SMTP, le choix de la bibliothèque de messagerie appropriée, la connexion avec celle-ci ainsi que l'intégration avec le processus de réinitialisation de mot de passe existant.
 
+### Connexion
+Il est a noté que le bouton remember me ne fonctionne pas, celui-ci affiche une erreur 500.
+
 ## Amélioration des processus de qualité du logiciel
 ### Tests unitaires et de fonctionnalités
 Les tests utilisent actuellement la même base de donnée que l'environnement de développement .Il serait intéressant de changer cela pour 2 raisons:
